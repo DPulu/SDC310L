@@ -2,6 +2,7 @@
 <html>
 <head>
     <title>Product Catalog</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
     <h1>Product Catalog</h1>
@@ -10,7 +11,7 @@
 
     <br><br>
 
-    <table border="1" cellpadding="10">
+    <table>
         <tr>
             <th>Product ID</th>
             <th>Product Name</th>

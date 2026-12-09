@@ -2,6 +2,7 @@
 <html>
 <head>
     <title>Shopping Cart</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
     <h1>Shopping Cart</h1>
@@ -10,7 +11,7 @@
 
     <br><br>
 
-    <table border="1" cellpadding="10">
+    <table>
         <tr>
             <th>Product ID</th>
             <th>Product Name</th>
@@ -64,6 +65,11 @@
         </strong>
     </p>
 
-    <button disabled>Check Out</button>
+    <form method="POST">
+        <button name="action" value="checkout"
+            <?php if ($totals["totalQuantity"] === 0) echo "disabled"; ?>>
+            Check Out
+        </button>
+    </form>
 </body>
 </html>

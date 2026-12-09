@@ -1,0 +1,103 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #121212;
+    color: #eeeeee;
+    margin: 40px auto;
+    padding: 0 25px;
+    max-width: 1200px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+h2 {
+    margin-top: 30px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #1e1e1e;
+    margin-top: 15px;
+}
+
+th {
+    background-color: #303030;
+    color: #ffffff;
+}
+
+th, td {
+    padding: 15px;
+    border: 1px solid #444444;
+    text-align: center;
+}
+
+tr:hover {
+    background-color: #292929;
+}
+
+a {
+    display: inline-block;
+    background-color: #2563eb;
+    color: white;
+    padding: 10px 16px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+a:hover {
+    background-color: #1d4ed8;
+}
+
+button {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 8px 12px;
+    margin: 2px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button:hover {
+    background-color: #1d4ed8;
+}
+
+button[value="remove"] {
+    background-color: #b91c1c;
+}
+
+button[value="remove"]:hover {
+    background-color: #991b1b;
+}
+
+button[value="checkout"] {
+    background-color: #15803d;
+    padding: 12px 24px;
+    font-size: 16px;
+}
+
+button[value="checkout"]:hover {
+    background-color: #166534;
+}
+
+button:disabled {
+    background-color: #555555;
+    color: #aaaaaa;
+    cursor: not-allowed;
+}
+
+p {
+    line-height: 1.6;
+}
+
+strong {
+    font-size: 20px;
+}

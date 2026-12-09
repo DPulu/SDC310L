@@ -36,6 +36,11 @@ class CartModel
         return $_SESSION["cart"][$id] ?? 0;
     }
 
+    public function clearCart()
+    {
+        $_SESSION["cart"] = [];
+    }
+
     public function getCartProducts($products)
     {
         $cartProducts = [];

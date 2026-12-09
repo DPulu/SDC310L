@@ -13,6 +13,17 @@ class CartController
 
     public function index()
     {
+        if ($_SERVER["REQUEST_METHOD"] === "POST") {
+            $action = $_POST["action"] ?? "";
+
+            if ($action === "checkout") {
+                $this->cartModel->clearCart();
+
+                header("Location: index.php");
+                exit;
+            }
+        }
+
         $products = $this->productModel->getAllProducts();
 
         $cartProducts = $this->cartModel->getCartProducts($products);
